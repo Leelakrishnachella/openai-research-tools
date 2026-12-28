@@ -1,0 +1,3 @@
+{"title":"Compact vision models","abstract":"Feature distillation transfers visual representations from a transformer to a smaller classifier."}
+{"title":"Wrist sensors for sleep staging","abstract":"We align motion and heart rate in thirty second windows to estimate sleep stages."}
+{"title":"Testing hardware interfaces","abstract":"A verification environment checks transactions and reset timing in a simulated bus."}
